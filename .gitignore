@@ -10,5 +10,6 @@ out/
 # Docs
 docs/
 solutions/
+_Utils/
 # Dotenv file
 .env
