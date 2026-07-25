@@ -1,5 +1,7 @@
 # 0xCairo III: Security Day — EVM CTF
 
+![0xCairo 3 EVM CTF](./EVM%20CTF%20Poster-selection.png)
+
 A set of **4 hands-on EVM security challenges** built with [Foundry](https://book.getfoundry.sh/).
 Each challenge ships a deliberately vulnerable contract in `src/` and a matching
 test in `test/` where you write your exploit. Break the contract, make the test
