@@ -4,7 +4,7 @@ pragma solidity ^0.8.13;
 /// @title CairoVault
 /// @notice A vault holding 10 ETH. To open it you must:
 ///           1. know the secret phrase whose keccak256 equals `answerHash`
-///              (hint: "who won the 2022 World Cup?"), and
+///              (hint: "Who is Hosting this event 0xCairo III"), and
 ///           2. be the `owner`.
 /// @dev    The owner check is broken. The contract validates the caller against
 ///         the *decoded* `sender` field, but re-reads the "admin" address from a
